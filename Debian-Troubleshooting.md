@@ -1,6 +1,6 @@
 ## Frozen Login Screen (Wayland)
 
-When logging in (not using recovery mode), cursor will blink once in the login screen and then will freeze. Can always get into system using recovery mode, and do not have issues once booted. I think it's an SDDM issue.
+When logging in (not using recovery mode), cursor will blink once in the login screen and then will freeze. Cursor still moves, but page is not interactive. Can always get into system using recovery mode, and do not have issues once booted. I think it's an SDDM issue.
 
 ### System
 - Debian 13
@@ -12,3 +12,6 @@ When logging in (not using recovery mode), cursor will blink once in the login s
 
 ### Steps Taken
 1. Run journalctl in tty
+
+### Notes
+- After booting normally, then running TTY, then quitting and booting normally, did not have freeze.
