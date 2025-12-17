@@ -6,7 +6,7 @@ Requirements:
 - Shared partition accessible to all OS's 
 
 Steps:
-1. Install Syncthing on each OS. Must be version 1.X or 2.X on all OS's
+1. Install Syncthing on each OS. Must be version 1.X or 2.X on all OS's (either is fine, they just can't mix)
 2. On a Linux setup, pause Syncthing and move all configuration files (usually in `~/.local/state/syncthing/`) to the shared partition
 3. Create a symlink where the configuration files originally were to the moved files
 4. On your other OS's, replace all `*.pem` files and the `index-v2` (or v1.X equivalent) with symlinks to those on the shared partition
