@@ -6,7 +6,7 @@
 When logging in (not using recovery mode), cursor will blink once in the login screen and then will freeze. Cursor still moves, but page is not interactive. Can always get into system using recovery mode, and do not have issues once booted. I think it's an SDDM issue.
 
 ### Solution
-- Installed [this](https://github.com/Keyitdev/sddm-astronaut-theme/tree/master) theme and the problem went away
+- Installed [this](https://github.com/Keyitdev/sddm-astronaut-theme/tree/master) theme and the problem went away. My guess is that this has some check-and-wait logic for GPU initialization that the default themes don't
 
 ### System
 - Debian 13
