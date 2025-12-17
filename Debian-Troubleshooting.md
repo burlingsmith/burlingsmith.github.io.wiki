@@ -11,7 +11,9 @@ When logging in (not using recovery mode), cursor will blink once in the login s
 - NVIDIA driver version 580.95.05
 
 ### Steps Taken
-1. Run journalctl in tty
+1. Run journalctl in tty, lo
+2. Run sudo dpkg-reconfigure sddm 
+3. Create /etc/sddm.conf with [Theme]\nCurrent=breeze
 
 ### Notes
 - After booting normally, then running TTY, then quitting and booting normally, did not have freeze.
