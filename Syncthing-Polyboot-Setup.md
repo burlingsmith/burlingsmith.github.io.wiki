@@ -13,7 +13,7 @@ Steps:
 
 ### Notes
 - I used `mklink` for Windows symlinks 
-- NixOS is weird. I recommend setting `overrideDevices = false; overrideFolders = false;` to make it behave more in line with other distros
+- NixOS is weird. I recommend setting `overrideDevices = false; overrideFolders = false;` to make it behave more in-line with other distros
 
 ### Journal
 
