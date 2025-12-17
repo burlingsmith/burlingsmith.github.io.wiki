@@ -3,7 +3,7 @@
 ### TL;DR
 
 Requirements:
-- Shared partition accessible to both OS's 
+- Shared partition accessible to all OS's 
 
 Steps:
 1. Install Syncthing on each OS. Must be version 1.X or 2.X on both OS's
