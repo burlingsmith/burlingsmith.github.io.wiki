@@ -11,6 +11,9 @@ Steps:
 3. Create a symlink where the configuration files originally were to the moved files
 4. On your other OS's, replace all `*.pem` files and the `index-v2` (or v1.X equivalent) with symlinks to those on the shared partition
 
+### Notes
+- I used `mklink` for Windows symlinks 
+- NixOS is weird. I recommend setting `overrideDevices = false; overrideFolders = false;` to make it behave more in line with other distros
 
 ### Journal
 
