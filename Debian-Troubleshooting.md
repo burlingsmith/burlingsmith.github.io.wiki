@@ -1,6 +1,9 @@
-## Frozen Login Screen (Wayland)
+## Frozen Login Screen (SDDM, Wayland, Nvidia, KDE Plasma)
 
 When logging in (not using recovery mode), cursor will blink once in the login screen and then will freeze. Cursor still moves, but page is not interactive. Can always get into system using recovery mode, and do not have issues once booted. I think it's an SDDM issue.
+
+### Solution
+- Once in GUI, go to System Settings > Login Screen (SDDM) and set to "Debian Breeze"
 
 ### System
 - Debian 13
