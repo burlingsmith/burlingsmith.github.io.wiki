@@ -1,4 +1,21 @@
-2025-12-16:
+## Shared Syncthing Database on Polyboot Setup
+
+### TL;DR
+
+Requirements:
+- Shared partition accessible to both OS's 
+
+Steps:
+1. Install Syncthing on each OS. Must be version 1.X or 2.X on both OS's
+2. On a Linux setup, pause Syncthing and move all configuration files (usually in `~/.local/state/syncthing/`) to the shared partition
+3. Create a symlink where the configuration files originally were to the moved files
+4. On your other OS's, replace all `*.pem` files and the `index-v2` (or v1.X equivalent) with symlinks to those on the shared partition
+
+
+### Journal
+
+#### 2025-12-16
+
 - Uninstalled Ubuntu a few weeks ago. System was configured back then for dual-boot Syncthing with Windows. Windows is still configured for Syncthing using the same file layout. Goal is to setup Syncthing using same file structure on Debian.
 - Files are all on shared storage drive 
 - Done with Syncthing 2.0.12 on both Windows and Debian
